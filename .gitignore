@@ -24,13 +24,14 @@ Thumbs.db
 */_pre_core_backup/
 tvtarget/output/
 
-# tvtarget 运行时快照: 每日重算的产物, 只有种子表 screen_seed.json 入 git
+# tvtarget 运行时数据一律不入 git。种子表 screen_seed.json 自 2026-11-29 起也不再入 git (已从当前版本移除)。
+# 整个 tvtarget/data/ 其实已被上面的 data/ 规则忽略, 下面几行只是点名。
 # (2026-09-07: history_snap/beat 曾被误 add 进仓库, 其中 screen_2026-08-31.json 还是
 #  08-30 的逐字节副本 —— 假快照污染了回看; 已 git rm --cached 并在此钉死)
 tvtarget/data/history_snap/
 tvtarget/data/beat/
 tvtarget/data/screen.json
-!tvtarget/data/screen_seed.json
+tvtarget/data/screen_seed.json
 
 # 计划任务隐藏运行包装 run_hidden.vbs 的任务日志 (卡 PCHIDE, 2026-10-06): logs/task_YYYYMMDD.log, 本地保留 60 天
 logs/
